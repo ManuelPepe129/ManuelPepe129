@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Manuel 👋</h1>
+<h1 align="center">Hi, I'm Manuel</h1>
 <h3 align="center">3D Software Engineer · Unreal Engine 5 / C++ · Real-time rendering & VR</h3>
 
 <p align="center">
